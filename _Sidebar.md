@@ -2,6 +2,7 @@
 
 <img src="https://github.com/rbdubz3/smart-setpoints-indigo/blob/master/assets/img/smart-thermostat.png" width="75"/>&nbsp;&nbsp;<img src="https://github.com/rbdubz3/smart-setpoints-indigo/blob/master/assets/img/indigo-icon.png" width="75"/>
 
+![Smart Setpoints](wiki_images/smart-thermostat.png "Smart Setpoints")
 
 ### [Home](Home)
 
