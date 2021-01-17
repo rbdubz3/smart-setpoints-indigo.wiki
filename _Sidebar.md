@@ -1,6 +1,6 @@
-# Sylvania Lightify Plugin for Indigo
+# Smart Setpoints Plugin for Indigo
 
-<img src="https://github.com/rbdubz3/sylvania-lightify-indigo/blob/master/assets/img/lightify-icon.png" width="75"/>&nbsp;&nbsp;<img src="https://github.com/rbdubz3/sylvania-lightify-indigo/blob/master/assets/img/indigo-icon.png" width="75"/>
+<img src="https://github.com/rbdubz3/smart-setpoints-indigo/blob/master/assets/img/smart-thermostat.png" width="75"/>&nbsp;&nbsp;<img src="https://github.com/rbdubz3/smart-setpoints-indigo/blob/master/assets/img/indigo-icon.png" width="75"/>
 
 
 ### [Home](Home)
