@@ -10,6 +10,12 @@
 
 ### [Releases](releases)
 
+### [Installation and Setup](install-setup)
+
+  * [Plugin Config](install-setup#plugin-config)
+
+  * [Device Config](install-setup#device-config)
+
 ### [Support and Troubleshooting](support-troubleshooting)
 
   * [Indigo Forum](support-troubleshooting#indigo-forum)

@@ -1,9 +1,9 @@
 # Smart Setpoints Plugin for Indigo
 
-This [Indigo Domotics][3] plugin is for use with Indigo Thermostat device types. The plugin collects the last 10 setpoint values for each hour of the day. On regular intervals, the plugin will update the Thermostat setpoints to an average.
+This [Indigo Domotics][3] plugin is for use with Indigo Thermostat device types. The plugin collects the last 10 setpoint values for each hour of the day. On regular intervals, the plugin will update the Thermostat Setpoints to an average for the current hour of day.
 
 ### Plugin Features
-* Device Types - supports devices that extend the Indigo Thermostat device 
+* Device Types - supports devices that extend the Indigo Thermostat device type
 * Smart Setpoints - stores the last 10 changes made to the setpoints. Automatically updates the configured thermostat with an average of these last 10 values
 * Auto Update Interval - the plugin attempts to update the thermostat every 30 minutes. However, if the thermostat setpoint was updated manually within the last hour, the setpoints will be left as-is.
 
