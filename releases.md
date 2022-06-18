@@ -1,3 +1,8 @@
+### V2.0.0
+Date: 06/06/2021
+
+Feature: Update to use Python V3 for supporting Indigo 2022.1.0+
+
 ### V1.1.2 
 Date: 04/24/2021
 
