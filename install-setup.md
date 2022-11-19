@@ -7,10 +7,17 @@
 
 ### Device Config
 
-Thermostat - the desired device. This must be of the type Indigo Thermostat. This plugin has been tested with Insteon thermostats as well as those exposed via the Unistat plugin
-Temperature Units - Fahrenheit or Celcius
+* Thermostat - the desired device. This must be of the type Indigo Thermostat. This plugin has been tested with Insteon thermostats as well as those exposed via the Unistat plugin
+* Temperature Units - Fahrenheit or Celcius
+* Learn Cool Setpoint - Whether to automatically learn and update cool setpoints for this thermostat. 
+* Initial Cool Setpoint 12am-6am: - The initial value for cool setpoints for 12am-6am
+* Initial Cool Setpoint 6am-12pm: - The initial value for cool setpoints for 6am-12pm
+* Initial Cool Setpoint 12pm-6pm: - The initial value for cool setpoints for 12pm-6pm
+* Initial Cool Setpoint 6pm-12am: - The initial value for cool setpoints for 6pm-12am
+* Learn Heat Setpoint - Whether to automatically learn and update heat setpoints for this thermostat. 
+* Initial Heat Setpoint 12am-6am: - The initial value for heat setpoints for 12am-6am
+* Initial Heat Setpoint 6am-12pm: - The initial value for heat setpoints for 6am-12pm
+* Initial Heat Setpoint 12pm-6pm: - The initial value for heat setpoints for 12pm-6pm
+* Initial Heat Setpoint 6pm-12am: - The initial value for heat setpoints for 6pm-12am
 
-Learn Cool Setpoint - Whether to automatically learn and update cool setpoints for this thermostat. 
-Initial Cool Setpoint - The initial value for cool setpoints 
-Learn Heat Setpoint - Whether to automatically learn and update heat setpoints for this thermostat. 
-Initial Heat Setpoint - The initial value for heat setpoints 
+The 'Reset Setpoints' button will remove any of the existing 'learned' setpoint values and replace them with the hourly 'Initial' values. I find this useful when switching seasons.
